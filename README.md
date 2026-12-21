@@ -25,7 +25,7 @@ The app uses Logistic Regression with TF-IDF text features.
 
 Install Python, then open a terminal in this project folder.
 
-Optional: create and activate a virtual environment on Windows PowerShell:
+create and activate a virtual environment on Windows PowerShell:
 
 ```powershell
 py -m venv .venv
